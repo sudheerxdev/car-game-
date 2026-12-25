@@ -70,8 +70,8 @@ car-game-/
 
 ## Local Run
 
-1. Clone repository:
+1. Clone repository:  
    `git clone https://github.com/sudheerxdev/car-game-.git`
 2. Open `index.html` or directly open `game.html` in your browser.
 
-No build tools or frameworks are required.
+No build tools or frameworks are required for this.
